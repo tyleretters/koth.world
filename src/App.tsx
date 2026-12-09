@@ -21,7 +21,7 @@ function App() {
           <li className="mb-2">
             <a
               className="block border border-white bg-black p-1 text-xl text-[#FFFF00] underline hover:bg-white hover:text-black"
-              href="https://www.instagram.com/koth.world/"
+              href="https://www.instagram.com/_kingofthehole_/"
             >
               Instagram
             </a>
